@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>冰雪奇缘2_冰雪奇缘2剧情角色解析_冰雪奇缘2歌曲彩蛋</title>
+<meta name="description" content="冰雪奇缘2官方专题：梳理冰雪奇缘2的剧情脉络、角色成长、经典歌曲与隐藏彩蛋，呈现艾莎与安娜的冒险旅程与故事意涵。">
+<meta name="keywords" content="冰雪奇缘2">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.frozen2.example/">
+<meta property="og:title" content="冰雪奇缘2_冰雪奇缘2剧情角色解析_冰雪奇缘2歌曲彩蛋">
+<meta property="og:description" content="冰雪奇缘2剧情、角色成长、歌曲与彩蛋，一次看懂艾莎与安娜的冒险。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ice:#1d6fa5;
+  --ice-deep:#0d3b5c;
+  --ice-light:#8fd0ee;
+  --violet:#6b4fa0;
+  --frost:#eef6fb;
+  --frost2:#dfecf5;
+  --ink:#16303f;
+  --ink-2:#42606f;
+  --white:#fbfeff;
+  --accent:#e86a8a;
+  --shadow:0 10px 30px rgba(13,59,92,.14);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,var(--frost) 0%,#f6fbfe 40%,#eef7fc 100%);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--ice-deep);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.8rem);margin:.2em 0;}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .6em;}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem);margin:.2em 0 .5em;}
+p{margin:.6em 0;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---- header ---- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,254,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(29,111,165,.16);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:700;font-size:1.15rem;letter-spacing:.04em;
+  color:var(--ice-deep);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--ice);}
+.logo .flake{
+  width:34px;height:34px;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--ice),var(--ice-light));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 4px 12px rgba(29,111,165,.35);
+}
+.nav-toggle{
+  border:1px solid rgba(29,111,165,.3);background:var(--white);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+  color:var(--ice-deep);
+}
+.site-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--frost2);color:var(--ice-deep);text-decoration:none;}
+.site-nav a.active{background:var(--ice);color:#fff;}
+
+@media (max-width:820px){
+  .nav-toggle{display:inline-flex;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid rgba(29,111,165,.18);
+    box-shadow:var(--shadow);display:none;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;padding:.6rem 4vw 1rem;}
+  .site-nav a{border-radius:10px;padding:.7rem .9rem;}
+}
+@media (min-width:821px){.nav-toggle{display:none;}}
+
+/* ---- hero ---- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(143,208,238,.55),transparent 60%),
+    linear-gradient(135deg,#0d3b5c 0%,#1d6fa5 55%,#4aa3cf 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.28) 1px,transparent 1.4px),
+                   radial-gradient(rgba(255,255,255,.18) 1px,transparent 1.4px);
+  background-size:38px 38px,64px 64px;background-position:0 0,20px 26px;
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3.2rem);
+  align-items:center;
+}
+.hero h1{color:#fff;text-shadow:0 6px 22px rgba(0,0,0,.22);}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  text-transform:uppercase;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  margin-bottom:.9rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#e8f5fc;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-weight:600;text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--white);color:var(--ice-deep);box-shadow:0 8px 22px rgba(0,0,0,.2);}
+.btn-primary:hover{box-shadow:0 12px 28px rgba(0,0,0,.28);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.32);
+  border:1px solid rgba(255,255,255,.35);transform:rotate(-1.2deg);
+  transition:transform .4s ease;
+}
+.hero-art:hover{transform:rotate(0deg) scale(1.015);}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{order:-1;transform:none;}
+}
+
+/* ---- facts bar ---- */
+.facts{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:rgba(29,111,165,.14);border-radius:var(--radius);
+  overflow:hidden;margin:-2.2rem auto 0;position:relative;z-index:5;
+  box-shadow:var(--shadow);
+}
+.fact{background:var(--white);padding:1.1rem;text-align:center;}
+.fact b{display:block;font-size:1.35rem;color:var(--ice-deep);}
+.fact span{font-size:.85rem;color:var(--ink-2);}
+@media (max-width:720px){.facts{grid-template-columns:repeat(2,1fr);}}
+
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:820px;margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--violet);font-weight:700;
+}
+.section-head p{color:var(--ink-2);}
+
+/* ---- cards grid ---- */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+.card{
+  background:var(--white);border-radius:var(--radius);padding:1.3rem 1.35rem;
+  border:1px solid rgba(29,111,165,.14);box-shadow:0 4px 16px rgba(13,59,92,.06);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(107,79,160,.4);
+}
+.card h3{color:var(--ice-deep);}
+.card p{color:var(--ink-2);font-size:.95rem;}
+.card .tag{
+  display:inline-block;font-size:.76rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--frost2);color:var(--ice-deep);margin-bottom:.6rem;
+}
+
+/* ---- filter / search ---- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.toolbar input[type=search]{
+  flex:1 1 240px;min-width:200px;padding:.7rem 1rem;border-radius:999px;
+  border:1px solid rgba(29,111,165,.3);background:var(--white);font-size:.95rem;color:var(--ink);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid rgba(29,111,165,.3);background:var(--white);color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{background:var(--frost2);color:var(--ice-deep);}
+.chip.active{background:var(--ice);border-color:var(--ice);color:#fff;}
+.no-result{color:var(--ink-2);font-size:.95rem;padding:.8rem 0;display:none;}
+
+/* ---- timeline ---- */
+.timeline{position:relative;padding-left:1.6rem;margin-left:.4rem;}
+.timeline::before{
+  content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--ice),var(--violet));
+  opacity:.5;
+}
+.tl-item{position:relative;margin-bottom:1.4rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.33rem;top:.55rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--white);border:3px solid var(--ice);
+  box-shadow:0 0 0 3px rgba(143,208,238,.35);
+}
+.tl-item h3{margin:0 0 .25rem;color:var(--ice-deep);font-size:1.05rem;}
+.tl-item p{color:var(--ink-2);font-size:.95rem;margin:.2rem 0;}
+
+/* ---- songs ---- */
+.song-list{display:grid;gap:.7rem;}
+.song{
+  display:flex;align-items:center;gap:.9rem;background:var(--white);
+  border:1px solid rgba(29,111,165,.14);border-radius:12px;padding:.8rem 1rem;
+  transition:background .2s,transform .2s;
+}
+.song:hover{background:#f1f9fe;transform:translateX(4px);}
+.song .num{
+  width:2rem;height:2rem;flex:0 0 auto;border-radius:50%;
+  background:var(--frost2);color:var(--ice-deep);display:grid;place-items:center;
+  font-weight:700;font-size:.9rem;
+}
+.song .meta{flex:1;}
+.song .meta strong{display:block;color:var(--ice-deep);font-size:.98rem;}
+.song .meta small{color:var(--ink-2);font-size:.83rem;}
+.like-btn{
+  border:1px solid rgba(232,106,138,.4);background:var(--white);color:#c2425f;
+  border-radius:999px;padding:.35rem .85rem;cursor:pointer;font-size:.85rem;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover{background:#fdeef2;transform:translateY(-1px);}
+.like-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+/* ---- FAQ ---- */
+.faq-item{
+  background:var(--white);border:1px solid rgba(29,111,165,.14);
+  border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ice-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--frost);}
+.faq-q .plus{color:var(--violet);font-size:1.15rem;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:520px;padding:0 1.1rem 1rem;}
+.faq-a p{color:var(--ink-2);font-size:.93rem;margin:.2rem 0;}
+
+/* ---- promo band ---- */
+.band{
+  background:linear-gradient(120deg,#123f61,#2c7cb0 60%,#6b4fa0);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 70%);
+}
+.band h2{color:#fff;margin-top:0;}
+.band p{color:#dceefa;}
+.band .btn-primary{background:#fff;}
+.band-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+@media (max-width:760px){.band{grid-template-columns:1fr;}}
+
+/* ---- copy / toast ---- */
+.copy-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+.btn-outline{
+  background:var(--white);border:1px solid rgba(29,111,165,.35);color:var(--ice-deep);
+  padding:.55rem 1.1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.btn-outline:hover{background:var(--frost2);transform:translateY(-1px);}
+.btn-outline.saved{background:var(--violet);color:#fff;border-color:var(--violet);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:rgba(13,59,92,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---- footer ---- */
+.site-footer{
+  background:linear-gradient(180deg,#0d3b5c,#092b42);
+  color:#c5deec;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer a{color:#a8d3ea;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin:.3rem 0;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8fb6cd;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:.6rem;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;}}
+
+/* ---- back to top ---- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;
+  background:var(--ice);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(29,111,165,.45);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--ice-deep);}
+
+.note{
+  background:linear-gradient(135deg,#f3f8fc,#e9f4fb);
+  border-left:4px solid var(--ice);border-radius:10px;padding:1rem 1.2rem;
+  color:var(--ink-2);font-size:.94rem;
+}
+.stars{color:#e8a33d;letter-spacing:.1em;}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1rem;font-size:.94rem;color:var(--ink-2);}
+.kv dt{font-weight:700;color:var(--ice-deep);}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"冰雪奇缘2",
+  "alternateName":"冰雪奇缘2官方专题",
+  "url":"https://www.frozen2.example/",
+  "description":"冰雪奇缘2剧情脉络、角色成长、歌曲与彩蛋解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"冰雪奇缘2"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.frozen2.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="冰雪奇缘2 首页"><span class="flake" aria-hidden="true">❄</span>冰雪奇缘2</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#story" class="active">剧情脉络</a></li>
+        <li><a href="#characters">角色成长</a></li>
+        <li><a href="#songs">原声歌曲</a></li>
+        <li><a href="#themes">主题解析</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Disney · 2026 专题</span>
+        <h1 id="heroTitle">冰雪奇缘2：踏上寻找真相的冰原之旅</h1>
+        <p class="lead">冰雪奇缘2把故事从阿伦黛尔的城堡推向传说中的魔法森林。艾莎、安娜、克里斯托夫、雪宝与驯鹿斯文一同出发，去回答一个关于魔法起源、家族记忆与自我归属的问题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">开始阅读</a>
+          <a class="btn btn-ghost" href="#songs">查看原声</a>
+        </div>
+        <div class="copy-bar">
+          <button class="btn-outline" id="copyLink">复制本页链接</button>
+          <button class="btn-outline" id="saveBtn" aria-pressed="false">☆ 收藏专题</button>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=1100&q=80" alt="冰雪奇缘2主题的雪山与冰湖，象征艾莎踏入的魔法森林与北方冰原" width="1100" height="720" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="facts" role="list" aria-label="冰雪奇缘2关键信息">
+      <div class="fact" role="listitem"><b>2019.11</b><span>影片正式上映</span></div>
+      <div class="fact" role="listitem"><b>103 分钟</b><span>片长与节奏</span></div>
+      <div class="fact" role="listitem"><b>7 首</b><span>主要原声曲目</span></div>
+      <div class="fact" role="listitem"><b>4 位</b><span>核心角色同行</span></div>
+    </div>
+  </div>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">storyline</span>
+        <h2 id="storyTitle">冰雪奇缘2的剧情脉络与叙事节点</h2>
+        <p>冰雪奇缘2没有把冲突放在反派身上，而是把矛盾放在“理解过去”这件事上。影片以四个关键节点推进，每一次推进都让艾莎更接近自己力量的来源，也让安娜更明白姐姐在承担什么。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <h3>一、风暴中的呼唤：阿伦黛尔的平静被打断</h3>
+          <p>冰雪奇缘2开场不久，艾莎便听见一个来自北方的声音，同时王国陷入奇怪的失序。魔法森林的雾气封印被重新提起，艾莎意识到这并非偶然。她与安娜在夜里聊起父母乘坐的那条船，这场对话为整部冰雪奇缘2埋下唯一的动机线索。</p>
+        </article>
+        <article class="tl-item">
+          <h3>二、穿越雾墙：魔法森林的第一重真相</h3>
+          <p>主角团跨越雾墙后，森林呈现出被时间冻住的样子。北地人与阿伦黛尔士兵仍保持着对峙姿态，风灵、火灵、水灵与土灵接连现身。冰雪奇缘2在这里给出了一个重要的转向：魔法并不是待被战胜的对象，而是需要被看见、被修复的关系。</p>
+        </article>
+        <article class="tl-item">
+          <h3>三、沉船与石碑：祖父时代的交易</h3>
+          <p>艾莎循着歌声进入记忆，看到了水坝建造背后的交易与背叛。冰雪奇缘2用一段回溯说明，森林的冰封并非天灾，而是一次人为决定的后果。安娜在渡船残骸中找到当年船长的航行记录，为后续的纠正行动提供了依据。</p>
+        </article>
+        <article class="tl-item">
+          <h3>四、水坝崩塌与阿塔哈兰：真正的第五灵</h3>
+          <p>当河流重新流动，真相被公开，风暴也随之平息。艾莎抵达阿塔哈兰，得知第五灵是她自己；安娜则在短暂失去姐姐的时刻做出决定，亲手触发水坝的倒塌。冰雪奇缘2最终的落点，不是加冕，而是各自找到合适的位置。</p>
+        </article>
+      </div>
+
+      <p class="note">关于冰雪奇缘2的长度与节奏，影片在前半段相对舒缓地铺陈世界规则，后半段才密集释放信息。初次观看时容易忽略的细节，往往在第二遍重温时才会显出彼此呼应的关系。</p>
+    </div>
+  </section>
+
+  <section id="characters" aria-labelledby="charTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">characters</span>
+        <h2 id="charTitle">冰雪奇缘2中的角色成长与关系变化</h2>
+        <p>冰雪奇缘2最被讨论的部分，是它如何处理“分离”。角色在这一部里各自独立完成了一段功课，而不是继续绑在同一个目标上。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="visually-hidden" for="charSearch" style="position:absolute;left:-9999px;">搜索角色</label>
+        <input type="search" id="charSearch" placeholder="搜索角色名称或关键词，例如：艾莎、变身、驯鹿" aria-label="搜索角色">
+        <div class="chips" role="group" aria-label="角色分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="magic">魔法侧</button>
+          <button class="chip" data-filter="human">王室与同行者</button>
+          <button class="chip" data-filter="spirit">森林生灵</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="charGrid">
+        <article class="card" data-cat="magic">
+          <span class="tag">魔法侧</span>
+          <h3>艾莎</h3>
+          <p>在冰雪奇缘2中，艾莎从“控制力量的女王”转变为“理解力量的人”。她接受了自己作为第五灵的定位，选择留在阿塔哈兰，而不是回到王位。冰雪奇缘2给她的结局不是牺牲，而是一种归还。</p>
+        </article>
+        <article class="card" data-cat="human">
+          <span class="tag">王室与同行者</span>
+          <h3>安娜</h3>
+          <p>安娜在冰雪奇缘2里完成了从追随者到决策者的跨越。面对姐姐失踪与王国危局，她独自作出摧毁水坝的选择，随后加冕为女王。她的勇气不再依赖他人确认，这正是冰雪奇缘2最扎实的角色弧线。</p>
+        </article>
+        <article class="card" data-cat="human">
+          <span class="tag">王室与同行者</span>
+          <h3>克里斯托夫</h3>
+          <p>克里斯托夫的戏份在冰雪奇缘2中偏向情感线索，他反复准备却说不出口的求婚，与主线冒险形成轻松的节奏缓冲。影片借此说明，安稳的日常同样是一种需要勇气的选择。</p>
+        </article>
+        <article class="card" data-cat="human">
+          <span class="tag">王室与同行者</span>
+          <h3>雪宝</h3>
+          <p>雪宝在冰雪奇缘2中承担了大量关于时间、成长与死亡的提问。随着旅程推进，他一度融化，随后被艾莎重新赋予生命，这段经历让影片多了几分成年人的意味。</p>
+        </article>
+        <article class="card" data-cat="human">
+          <span class="tag">王室与同行者</span>
+          <h3>斯文</h3>
+          <p>作为全程同行者，斯文在冰雪奇缘2中既是交通工具也是情绪出口。它在夜晚与克里斯托夫的对手戏，把“说不出口的话”处理得既好笑又贴切。</p>
+        </article>
+        <article class="card" data-cat="spirit">
+          <span class="tag">森林生灵</span>
+          <h3>风灵与火灵</h3>
+          <p>风灵盖尔与火灵布鲁尼在冰雪奇缘2中负责展现森林的脾气。它们不是敌人，而是秩序的守卫者，只有被尊重时才会安静下来。</p>
+        </article>
+        <article class="card" data-cat="spirit">
+          <span class="tag">森林生灵</span>
+          <h3>水灵诺克</h3>
+          <p>水灵在冰原与河流中现身，在冰雪奇缘2里承担了最关键的考验：艾莎必须接受马形之水的引导，才能抵达阿塔哈兰。它同时解释了“水有记忆”这一核心设定。</p>
+        </article>
+        <article class="card" data-cat="spirit">
+          <span class="tag">森林生灵</span>
+          <h3>大地巨人</h3>
+          <p>沉睡的石头巨人在冰雪奇缘2中被水坝引来，它们的愤怒是压迫的直接回应。巨人并非破坏者，而是被遗忘的契约的执行者。</p>
+        </article>
+        <article class="card" data-cat="magic">
+          <span class="tag">魔法侧</span>
+          <h3>艾达娜与声之记忆</h3>
+          <p>母亲在冰雪奇缘2中留下的信息，以歌声与记忆片段的方式出现。她的身世解释了艾莎天赋的来历，也把“出生即不同”的议题温柔地安放下来。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noChar">没有匹配的角色，试试“艾莎”“雪宝”“森林”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="songs" aria-labelledby="songTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">soundtrack</span>
+        <h2 id="songTitle">冰雪奇缘2原声歌曲与旋律记忆点</h2>
+        <p>冰雪奇缘2的音乐承担了叙事功能。如果你把七首歌连起来听，基本就是一条从困惑到确认、从分离到接受的完整路线。点击下方按钮可以标出你喜欢的曲目。</p>
+      </div>
+
+      <div class="song-list" id="songList">
+        <div class="song">
+          <span class="num">01</span>
+          <div class="meta"><strong>All Is Found</strong><small>开场的摇篮曲式低声吟唱，直接给出“北方有水一切有记忆”的设定</small></div>
+          <button class="like-btn" data-likes="128">♥ <span>128</span></button>
+        </div>
+        <div class="song">
+          <span class="num">02</span>
+          <div class="meta"><strong>Some Things Never Change</strong><small>阿伦黛尔的日常群像，节奏轻快，与之后的变化形成对照</small></div>
+          <button class="like-btn" data-likes="96">♥ <span>96</span></button>
+        </div>
+        <div class="song">
+          <span class="num">03</span>
+          <div class="meta"><strong>Into the Unknown</strong><small>冰雪奇缘2最具辨识度的主题曲，关于抗拒与服从内心的二选一</small></div>
+          <button class="like-btn" data-likes="342">♥ <span>342</span></button>
+        </div>
+        <div class="song">
+          <span class="num">04</span>
+          <div class="meta"><strong>When I Am Older</strong><small>雪宝式的机智提问，把成长焦虑变成一段轻巧的独白</small></div>
+          <button class="like-btn" data-likes="74">♥ <span>74</span></button>
+        </div>
+        <div class="song">
+          <span class="num">05</span>
+          <div class="meta"><strong>Reindeer(s) Are Better Than People</strong><small>重编版本，延续前作的幽默，补足克里斯托夫的心声</small></div>
+          <button class="like-btn" data-likes="58">♥ <span>58</span></button>
+        </div>
+        <div class="song">
+          <span class="num">06</span>
+          <div class="meta"><strong>Lost in the Woods</strong><small>冰雪奇缘2里最像“舞台剧时刻”的一段，失恋摇滚风的意外幽默</small></div>
+          <button class="like-btn" data-likes="112">♥ <span>112</span></button>
+        </div>
+        <div class="song">
+          <span class="num">07</span>
+          <div class="meta"><strong>Show Yourself</strong><small>艾莎抵达阿塔哈兰时的四分钟高潮，是全片情感的真正峰值</small></div>
+          <button class="like-btn" data-likes="408">♥ <span>408</span></button>
+        </div>
+        <div class="song">
+          <span class="num">08</span>
+          <div class="meta"><strong>The Next Right Thing</strong><small>安娜在黑暗中站起来的那首歌，冰雪奇缘2最被低估的段落</small></div>
+          <button class="like-btn" data-likes="265">♥ <span>265</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">themes</span>
+        <h2 id="themeTitle">冰雪奇缘2的主题解析与常见误读</h2>
+        <p>围绕冰雪奇缘2的讨论，常常从“没有明确反派”开始。这恰恰是理解这部作品的入口：真正的冲突来自历史留下的债务，以及人与人之间未说清的部分。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>关于“回家”与“离开”</h3>
+          <p>冰雪奇缘2并没有否定阿伦黛尔的价值，只是重新分配了每个人的位置。艾莎留在森林，安娜坐上王座，克里斯托夫经营冰铺，雪宝继续做会说话的雪人。四个角色各得其所，影片因此避开了“必须有人牺牲”的俗套。</p>
+        </article>
+        <article class="card">
+          <h3>关于成长与失去</h3>
+          <p>雪宝在冰雪奇缘2里反复提问“懂事之后会怎样”，是整部影片最直接的成年隐喻。他的融化与复活，把成长的代价说得很轻，却足以让成年观众沉默几秒。</p>
+        </article>
+        <article class="card">
+          <h3>关于音乐与记忆</h3>
+          <p>冰雪奇缘2把声音当成证据：母亲的歌声、船长的记录、水中的回声，都是被时间保存过的信息。艾莎之所以能拼出真相，靠的不是武力，而是愿意倾听。</p>
+        </article>
+        <article class="card">
+          <h3>关于“第五灵”的含义</h3>
+          <p>风、火、水、土构成自然四灵，而第五灵是人。冰雪奇缘2用这个结构说明，人并不是自然的对立面，而是连接者。艾莎的身份确认，是影片给出的答案，也是它留给观众的问题。</p>
+        </article>
+      </div>
+
+      <dl class="kv" style="margin-top:1.4rem;">
+        <dt>推荐观看方式</dt><dd>正片完整观看后，再单独重温《Show Yourself》与《The Next Right Thing》两段。</dd>
+        <dt>适合讨论的人群</dt><dd>关注女性成长叙事、动画音乐剧、家庭向故事结构的观众。</dd>
+        <dt>常见误读</dt><dd>把水坝崩塌理解为“破坏”，而非《冰雪奇缘2》里对错误契约的终止。</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="bandTitle">把冰雪奇缘2的旅程带进日常</h2>
+          <p>从阿伦黛尔到阿塔哈兰，冰雪奇缘2留下的不只是画面，还有关于倾听与选择的提示。收藏本页，方便随时回看剧情节点与歌曲清单。</p>
+          <div class="band-actions">
+            <button class="btn btn-primary" id="shareBtn">分享给朋友</button>
+            <button class="btn btn-ghost" id="bandCopy">复制链接</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1491002052546-bf38f186af56?auto=format&fit=crop&w=760&q=80" alt="冰雪奇缘2中魔法森林与雾气的意象，冰蓝色调象征记忆与真相" width="760" height="520" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">faq</span>
+        <h2 id="faqTitle">冰雪奇缘2常见疑问</h2>
+        <p>下面整理了围绕冰雪奇缘2最常被问到的几个问题，点击标题可展开答案。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">冰雪奇缘2和前作在故事上如何衔接？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>冰雪奇缘2延续了前作的世界观与角色关系，但主线换成了“追寻声音来源”。前作解决的是姐妹之间的距离，冰雪奇缘2处理的是她们各自的归属。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么艾莎最后没有回到王位？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>冰雪奇缘2给出的理由是身份与职责的匹配。艾莎的力量属于森林，管理王国则需要另一位更擅长与人相处的人，安娜恰好补上了这个位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《Into the Unknown》为什么反复出现？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它在冰雪奇缘2里既是艾莎的内心独白，也是推动她离开舒适区的动力。旋律的重复对应着她一次次无法忽视那个声音。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雪宝的结尾意味着什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>雪宝在冰雪奇缘2中经历的融化与重生，象征成长过程中的暂时失落。艾莎重新为他赋予生命，也说明关系并不会因为身份改变而消失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">初次观看冰雪奇缘2要注意哪些细节？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议留意开场父亲讲述的故事、母亲的摇篮曲歌词，以及石碑上的图案。冰雪奇缘2把关键线索分散在这些看似过场的片段里。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>冰雪奇缘2专题</h3>
+        <p style="font-size:.9rem;">聚焦冰雪奇缘2的剧情脉络、角色成长、原声歌曲与主题解析，帮助读者在细节里重新理解这段冰原上的故事。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">剧情脉络</a></li>
+          <li><a href="#characters">角色成长</a></li>
+          <li><a href="#songs">原声歌曲</a></li>
+          <li><a href="#themes">主题解析</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#songs">Show Yourself 段落解析</a></li>
+          <li><a href="#story">水坝事件的时间线</a></li>
+          <li><a href="#themes">第五灵与自然秩序</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 冰雪奇缘2专题 · 内容整理与观点分享</span>
+      <span>关键词：冰雪奇缘2</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  function copyText(text,msg){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast(msg);},function(){fallback(text,msg);});
+    }else{fallback(text,msg);}
+  }
+  function fallback(text,msg){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast(msg);}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    copyText(window.location.href,'链接已复制，可以分享给喜欢冰雪奇缘2的朋友');
+  });
+  document.getElementById('bandCopy').addEventListener('click',function(){
+    copyText(window.location.href,'链接已复制');
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'冰雪奇缘2剧情、角色与歌曲解析',url:window.location.href})
+        .catch(function(){copyText(window.location.href,'已复制链接，可直接粘贴分享');});
+    }else{
+      copyText(window.location.href,'已复制链接，可直接粘贴分享');
+    }
+  });
+
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var saved=saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏专题';
+    showToast(saved?'已加入收藏':'已取消收藏');
+  });
+
+  var likeBtns=document.querySelectorAll('.like-btn');
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?(n+1):(n-1);
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+    });
+  });
+
+  var faqBtns=document.querySelectorAll('.faq-q');
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var charGrid=document.getElementById('charGrid');
+  var cards=Array.prototype.slice.call(charGrid.querySelectorAll('.card'));
+  var noChar=document.getElementById('noChar');
+  var searchInput=document.getElementById('charSearch');
+  var chips=document.querySelectorAll('.chip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var text=(card.textContent||'').toLowerCase();
+      var cat=card.getAttribute('data-cat');
+      var matchQ=!q||text.indexOf(q)>-1;
+      var matchCat=activeFilter==='all'||cat===activeFilter;
+      var show=matchQ&&matchCat;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noChar.style.display=visible?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var links=document.querySelectorAll('.site-nav a');
+  links.forEach(function(a){
+    a.addEventListener('click',function(){
+      links.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
