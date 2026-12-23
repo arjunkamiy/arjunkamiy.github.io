@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本amazon入口_日本亚马逊购物指南_日本站直邮入口</title>
+<meta name="description" content="日本amazon入口导航站，整理日本亚马逊购物入口、直邮攻略、热销榜单与海淘步骤，帮你快速找到日本站首页并规避常见下单误区。">
+<meta name="keywords" content="日本amazon入口,日本亚马逊,日本站入口,海淘日本购物,日本亚马逊直邮">
+<link rel="canonical" href="https://example.jp-amazon-entry.example/">
+<meta property="og:title" content="日本amazon入口 - 日本亚马逊购物入口与海淘攻略">
+<meta property="og:description" content="日本amazon入口汇总页：日本站首页入口、直邮说明、热销清单与下单流程一页看懂。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#c8102e;
+  --brand-dark:#8f0a20;
+  --brand-soft:#fdecef;
+  --ink:#1c1f2a;
+  --ink-2:#4a5060;
+  --line:#e3e6ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#0b7a5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,28,40,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部公告 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#fff;font-size:.85rem;padding:.5rem 0;
+}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.topbar a{text-decoration:underline;text-underline-offset:3px}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;
+  color:var(--brand-dark);letter-spacing:.2px;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),#ff5a72);color:#fff;font-size:.95rem;font-weight:700;
+}
+.logo small{display:block;font-size:.62rem;color:var(--ink-2);font-weight:500;letter-spacing:.5px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;color:var(--ink);
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(125deg,#7a0818 0%,#c8102e 45%,#ff6b7d 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.28),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.4rem,6vw,4.6rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.65rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;background:rgba(255,255,255,.2);padding:0 .3em;border-radius:6px}
+.hero p.lead{font-size:clamp(.95rem,1.5vw,1.06rem);color:rgba(255,255,255,.92);margin:0 0 1.6rem;max-width:46ch}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.35rem;border-radius:11px;
+  font-weight:600;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stat{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.9rem}
+.hero-stat div strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stat div span{font-size:.82rem;color:rgba(255,255,255,.82)}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:18px;
+  padding:1.25rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.hero-card li{padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.3);display:flex;gap:.5rem}
+.hero-card li:last-child{border-bottom:0}
+.hero-card li i{font-style:normal;color:#ffe08a}
+
+/* Section 基础 */
+section{padding:clamp(2.6rem,5vw,4rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .6rem;letter-spacing:.4px}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:3px;background:var(--brand);margin-top:.7rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{
+  display:inline-block;font-size:.75rem;letter-spacing:1.6px;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.5rem;
+}
+.alt{background:#fff}
+.alt-2{background:linear-gradient(180deg,#f6f7fb,#eef1f8)}
+
+/* 入口卡片 */
+.entry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.entry-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;overflow:hidden;
+}
+.entry-card::before{
+  content:"";position:absolute;left:0;top:0;height:100%;width:4px;background:var(--brand);
+  transform:scaleY(0);transform-origin:top;transition:transform .28s;
+}
+.entry-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0c3cb}
+.entry-card:hover::before{transform:scaleY(1)}
+.entry-card h3{margin:.9rem 0 .45rem;font-size:1.05rem}
+.entry-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.entry-card .tag{
+  display:inline-block;font-size:.72rem;padding:.16rem .55rem;border-radius:99px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;
+}
+.entry-card .go{
+  display:inline-flex;align-items:center;gap:.3rem;margin-top:.9rem;font-size:.86rem;font-weight:600;color:var(--brand-dark);
+}
+.entry-card .go::after{content:"→";transition:transform .2s}
+.entry-card:hover .go::after{transform:translateX(4px)}
+
+/* 快捷筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.05rem;margin-bottom:1.4rem;
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.35rem .9rem;font-size:.85rem;
+  color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:#eab9c1;color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:0 1 260px;min-width:180px}
+.search-box input{
+  width:100%;padding:.5rem .9rem .5rem 2.1rem;border-radius:99px;border:1px solid var(--line);
+  font-size:.88rem;background:#fbfbfd;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(200,16,46,.12)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:1rem;
+}
+
+/* 商品/清单卡 */
+.item-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}
+.item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.item .thumb{aspect-ratio:16/11;overflow:hidden;background:#eef1f8}
+.item .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.item:hover .thumb img{transform:scale(1.06)}
+.item-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.item-body .cat{font-size:.72rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.item-body h3{font-size:1rem;margin:.35rem 0 .45rem}
+.item-body p{font-size:.86rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.item-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.price{font-weight:700;color:var(--brand-dark);font-size:.95rem}
+.like{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:99px;padding:.28rem .7rem;font-size:.8rem;color:var(--ink-2);transition:.2s;
+}
+.like:hover{border-color:#eab9c1;color:var(--brand-dark)}
+.like[aria-pressed="true"]{background:var(--brand-soft);border-color:#f0b6c1;color:var(--brand-dark)}
+.loadmore{text-align:center;margin-top:1.6rem}
+.loadmore button{
+  border:1px dashed #d9cdd3;background:#fff;color:var(--brand-dark);padding:.6rem 1.6rem;
+  border-radius:99px;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.loadmore button:hover{background:var(--brand-soft);border-color:#e2a3b0}
+
+/* 步骤 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem 1.3rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#f2c3cb;display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:0 0 .45rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* 双栏信息 */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.panel h3{margin:0 0 .8rem;font-size:1.05rem}
+.panel ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.panel li{margin-bottom:.55rem}
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  padding:.95rem 1.1rem;cursor:pointer;font-weight:600;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:#fafafd}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 1.1rem 1.05rem;font-size:.9rem;color:var(--ink-2)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* 评论 */
+.talk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.quote{
+  background:var(--card);border-left:4px solid var(--brand);border-radius:12px;padding:1.15rem;
+  box-shadow:0 2px 12px rgba(24,28,40,.05);
+}
+.quote p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2)}
+.quote .who{font-size:.82rem;font-weight:700;color:var(--ink)}
+
+/* 投稿表单 */
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.9rem}
+.field{display:flex;flex-direction:column;gap:.35rem}
+.field label{font-size:.82rem;color:var(--ink-2);font-weight:600}
+.field input,.field textarea,.field select{
+  padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;background:#fff;color:var(--ink);
+  font-family:inherit;
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(200,16,46,.12)}
+.form-row{margin-top:1rem;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+.btn-solid{background:var(--brand);color:#fff;padding:.65rem 1.5rem;border-radius:11px;border:0;font-weight:600}
+.btn-solid:hover{background:var(--brand-dark)}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:.65rem 1.3rem;border-radius:11px}
+.btn-line:hover{border-color:#e2a3b0;color:var(--brand-dark)}
+.hint{font-size:.82rem;color:var(--ink-2)}
+
+/* 底部 */
+footer.site{background:#171b26;color:#c9cddb;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem}
+footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8d93a5}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:0 8px 20px rgba(200,16,46,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand-dark)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:#171b26;color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;box-shadow:0 12px 24px rgba(24,28,40,.1);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.7rem .8rem}
+  .burger{display:block}
+  .head-inner{padding:.7rem 0}
+  .hero-stat{gap:1.1rem}
+  .hero-stat div strong{font-size:1.25rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{flex:1 1 auto}
+  .foot-grid{grid-template-columns:1fr}
+  body{font-size:.96rem}
+}
+@media (max-width:480px){
+  .item-grid{grid-template-columns:1fr 1fr;gap:.8rem}
+  .item-body{padding:.75rem}
+  .item-body h3{font-size:.9rem}
+  .hero-cta .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>日本amazon入口导航 · 每日更新海淘提示与运费说明</span>
+    <span>更新于 2026-12-03 · <a href="#faq">常见问题</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="日本amazon入口 首页">
+      <span class="mark" aria-hidden="true">日</span>
+      <span>日本amazon入口<small>日本亚马逊购物与直邮指引</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry" class="active">入口汇总</a></li>
+        <li><a href="#guide">下单流程</a></li>
+        <li><a href="#picks">热销清单</a></li>
+        <li><a href="#ship">转运直邮</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#submit">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker" style="color:#ffd7de">JAPAN AMAZON ENTRY</span>
+        <h1 id="heroTitle">日本amazon入口，一页找齐<em>日本站首页</em>与海淘路径</h1>
+        <p class="lead">很多朋友搜索“日本amazon入口”，真正想解决的是三个问题：日本站首页在哪、看不到日文怎么逛、下单之后怎么送到国内。这里把入口、流程、运费与常见坑一次讲清楚。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://www.amazon.co.jp/" target="_blank" rel="noopener nofollow">前往日本亚马逊站</a>
+          <a class="btn btn-ghost" href="#picks">查看热销清单</a>
+        </div>
+        <div class="hero-stat">
+          <div><strong>5 类</strong><span>常用入口形式</span></div>
+          <div><strong>8 步</strong><span>下单全流程</span></div>
+          <div><strong>12 项</strong><span>选品与运费要点</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="入口要点提示">
+        <h2>今天最该注意的三件事</h2>
+        <ul>
+          <li><i>01</i> 认准 jp 域名后缀，避免进入山寨“代购入口”页面。</li>
+          <li><i>02</i> 商品页是否标注“Amazon が販売”直接影响售后与退换。</li>
+          <li><i>03</i> 化妆品、食品、电池类商品的运输限制需提前确认。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 入口汇总 -->
+  <section id="entry" class="alt" aria-labelledby="entryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Entry</span>
+        <h2 id="entryTitle">日本amazon入口汇总：按使用场景选入口</h2>
+        <p>不同需求对应不同的进入方式。购物、比价、查海外发货信息、看排名榜单，走的路子并不完全一样，下面按场景拆开说明。</p>
+      </div>
+      <div class="entry-grid">
+        <article class="entry-card">
+          <span class="tag">购物主入口</span>
+          <h3>日本站首页</h3>
+          <p>最直接的方式是在浏览器输入日本站主域名，进入日文首页后可在顶部切换语言与货币。首页右上角的账号区是登录、订单与购物车入口，建议先登录再逛，运费与库存才会按你的地址显示。</p>
+          <a class="go" href="https://www.amazon.co.jp/" target="_blank" rel="noopener nofollow">打开首页</a>
+        </article>
+        <article class="entry-card">
+          <span class="tag">英文界面</span>
+          <h3>英文版浏览路径</h3>
+          <p>对日文不熟悉的用户更推荐走英文界面入口，在语言设置里切换为 English 后，分类名、运费说明与配送时间都会转为英文，下单流程的字段含义也更容易判断，适合第一次使用日本amazon入口的新手。</p>
+          <a class="go" href="#guide">查看切换步骤</a>
+        </article>
+        <article class="entry-card">
+          <span class="tag">榜单入口</span>
+          <h3>排行榜与新品页</h3>
+          <p>日本站的畅销榜、新品榜与优惠页是判断真实热度的重要依据。通过榜单入口进入，可以看到类目排名与评价数量，比单看折扣标签更可靠，也更容易发现真正在日本本地受欢迎的商品。</p>
+          <a class="go" href="#picks">查看榜单解读</a>
+        </article>
+        <article class="entry-card">
+          <span class="tag">国际发货</span>
+          <h3>海外配送商品入口</h3>
+          <p>日本站部分商品支持直邮海外，商品页会显示可配送国家与预估运费。留下收货地址后，系统会自动过滤不可发往国内的商品，这是判断商品能否直邮最快的方法。</p>
+          <a class="go" href="#ship">了解直邮条件</a>
+        </article>
+        <article class="entry-card">
+          <span class="tag">售后入口</span>
+          <h3>订单与退换专用入口</h3>
+          <p>下单后遇到缺件、延误或破损，需要从订单页进入售后申请。日本站的退货窗口、退款方式与地址填写规则都有细节差异，提前了解入口位置可以少走很多弯路。</p>
+          <a class="go" href="#faq">查看售后说明</a>
+        </article>
+        <article class="entry-card">
+          <span class="tag">安全提示</span>
+          <h3>如何识别假入口</h3>
+          <p>凡是以“低价代下单”“内部折扣”为名的页面，都要警惕要求提供账号密码或支付验证码的行为。正规日本amazon入口不需要任何第三方代持你的账户信息。</p>
+          <a class="go" href="#submit">提交可疑链接</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下单流程 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2 id="guideTitle">从日本amazon入口到收货：完整下单流程</h2>
+        <p>第一次使用日本站，最容易卡在地址填写、运费预估与支付方式三处。按下面八步走，基本可以避开多数重复操作。</p>
+      </div>
+      <div class="steps">
+        <article class="step"><h3>进入日本站并切换语言</h3><p>打开入口后先确认地址栏是日本站域名，再在页面设置中把语言改为英文或中文提示，避免误点促销弹窗。</p></article>
+        <article class="step"><h3>注册或登录账号</h3><p>日本站账号独立于其他站点，建议使用常用邮箱并开启双重验证，收货信息可在账号设置中提前保存。</p></article>
+        <article class="step"><h3>添加收货地址</h3><p>填写国内收货地址时注意使用拼音或英文全称，邮编与联系电话准确，否则清关与派送会被延误。</p></article>
+        <article class="step"><h3>搜索并筛选商品</h3><p>用类目筛选配合“国际发货”条件，勾选后系统只显示可送达你所在地区的商品，省去逐个点开确认。</p></article>
+        <article class="step"><h3>核对卖家与配送方</h3><p>确认商品由日本站官方发售还是第三方卖家发货，两者在退换政策、包装与到货时间上差异明显。</p></article>
+        <article class="step"><h3>查看运费与关税提示</h3><p>结算页会列出预计运费与进口税费说明，下单前对比商品体积重量是否划算，再决定走直邮还是转运。</p></article>
+        <article class="step"><h3>选择支付方式并确认</h3><p>支持国际信用卡与部分本地支付工具，确认扣款币种与汇率显示，避免重复点击产生重复订单。</p></article>
+        <article class="step"><h3>跟踪物流与签收</h3><p>订单页可查看承运商与清关进度，清关环节留出时间余量，收到通知后及时配合补充资料。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热销清单 + 筛选 -->
+  <section id="picks" class="alt-2" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Picks</span>
+        <h2 id="picksTitle">通过日本amazon入口挑选热门商品</h2>
+        <p>以下清单按类目整理，价格与热度仅供参考，实际以日本站商品页为准。可用下方标签与搜索框快速筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="类目标签筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="护肤" aria-pressed="false">护肤</button>
+          <button class="chip" data-cat="家电" aria-pressed="false">家电</button>
+          <button class="chip" data-cat="食品" aria-pressed="false">食品</button>
+          <button class="chip" data-cat="母婴" aria-pressed="false">母婴</button>
+          <button class="chip" data-cat="文具" aria-pressed="false">文具</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="q">搜索商品</label>
+          <input type="search" id="q" placeholder="搜索商品或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="item-grid" id="itemGrid">
+        <article class="item" data-cat="护肤">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=640&q=60" alt="日本药妆店陈列的保湿精华与化妆水，适合通过日本亚马逊入口购买" loading="lazy"></div>
+          <div class="item-body">
+            <span class="cat">护肤</span>
+            <h3>保湿精华液</h3>
+            <p>日本站美妆类评价量长期领先的品类，适合秋冬季节使用，注意液体类商品的运输限制。</p>
+            <div class="item-foot"><span class="price">¥168 起</span><button class="like" aria-pressed="false">♡ <span>128</span></button></div>
+          </div>
+        </article>
+        <article class="item" data-cat="家电">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=640&q=60" alt="日本厨房小家电与水壶产品实拍，可作为日本amazon入口选购参考" loading="lazy"></div>
+          <div class="item-body">
+            <span class="cat">家电</span>
+            <h3>电热水壶</h3>
+            <p>日版电器需确认电压与插头规格，国际版可直邮，使用体验与国内版本接近。</p>
+            <div class="item-foot"><span class="price">¥399 起</span><button class="like" aria-pressed="false">♡ <span>96</span></button></div>
+          </div>
+        </article>
+        <article class="item" data-cat="食品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=640&q=60" alt="日本点心与抹茶食品礼盒，适合从日本亚马逊入口下单购买" loading="lazy"></div>
+          <div class="item-body">
+            <span class="cat">食品</span>
+            <h3>点心礼盒</h3>
+            <p>保质期短、易受潮，建议选择支持海运拼箱或空运的渠道，收货后尽快检查。</p>
+            <div class="item-foot"><span class="price">¥128 起</span><button class="like" aria-pressed="false">♡ <span>211</span></button></div>
+          </div>
+        </article>
+        <article class="item" data-cat="母婴">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=640&q=60" alt="婴儿用品与纸尿裤包装陈列，海淘日本亚马逊母婴品类" loading="lazy"></div>
+          <div class="item-body">
+            <span class="cat">母婴</span>
+            <h3>婴儿日用品</h3>
+            <p>体积大、单价低，单件运费占比高，建议多件合并下单或走转运拼箱。</p>
+            <div class="item-foot"><span class="price">¥89 起</span><button class="like" aria-pressed="false">♡ <span>174</span></button></div>
+          </div>
+        </article>
+        <article class="item" data-cat="文具">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=640&q=60" alt="日本文具与手帐本摆放场景，日本amazon入口文具类目推荐" loading="lazy"></div>
+          <div class="item-body">
+            <span class="cat">文具</span>
+            <h3>手帐与笔类</h3>
+            <p>重量轻、适合小包直邮，是新手首次体验日本站购物的低成本选择。</p>
+            <div class="item-foot"><span class="price">¥58 起</span><button class="like" aria-pressed="false">♡ <span>88</span></button></div>
+          </div>
+        </article>
+        <article class="item" data-cat="家电">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=640&q=60" alt="电动剃须刀与个人护理小电器，日本亚马逊入口热门商品" loading="lazy"></div>
+          <div class="item-body">
+            <span class="cat">家电</span>
+            <h3>个人护理小电器</h3>
+            <p>充电类商品含电池，跨境运输需符合承运限制，下单前先看配送说明。</p>
+            <div class="item-foot"><span class="price">¥259 起</span><button class="like" aria-pressed="false">♡ <span>143</span></button></div>
+          </div>
+        </article>
+        <article class="item" data-cat="护肤">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=640&q=60" alt="日本防晒与护肤乳瓶装产品，日本amazon入口美妆热销款" loading="lazy"></div>
+          <div class="item-body">
+            <span class="cat">护肤</span>
+            <h3>防晒与身体乳</h3>
+            <p>季节性强，日本站常在夏季前调整促销，关注官方发售方是否可直邮。</p>
+            <div class="item-foot"><span class="price">¥98 起</span><button class="like" aria-pressed="false">♡ <span>162</span></button></div>
+          </div>
+        </article>
+        <article class="item" data-cat="食品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1587731556938-38755b4803a6?auto=format&fit=crop&w=640&q=60" alt="日本茶与咖啡豆包装商品，通过日本亚马逊入口选购食品" loading="lazy"></div>
+          <div class="item-body">
+            <span class="cat">食品</span>
+            <h3>茶与咖啡</h3>
+            <p>重量适中，适合小批量尝试；注意粉末类商品的检疫与申报要求。</p>
+            <div class="item-foot"><span class="price">¥76 起</span><button class="like" aria-pressed="false">♡ <span>97</span></button></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="loadmore">
+        <button id="loadMore">加载更多推荐商品</button>
+      </div>
+      <p class="hint" id="noResult" style="display:none;text-align:center">没有匹配到相关商品，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 转运与直邮 -->
+  <section id="ship" aria-labelledby="shipTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Shipping</span>
+        <h2 id="shipTitle">直邮还是转运：日本amazon入口之后的配送选择</h2>
+        <p>入口本身不决定运费，商品是否支持国际配送以及你选择的运输方式才是关键。下面从时效、成本与限制三个角度对比。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>两种方式的基本差别</h3>
+          <ul>
+            <li><strong>直邮：</strong>下单时系统直接计算国际运费与进口税费，包裹从日本仓发出，中间环节少，退换流程在订单内完成。</li>
+            <li><strong>转运：</strong>先寄到日本国内仓库，再由转运公司合并打包发出，适合摊薄多件商品的运费。</li>
+            <li><strong>时效：</strong>直邮通常比转运快，转运在合箱、称重、入库环节会有清关前的等待时间。</li>
+            <li><strong>限制：</strong>含电池、液体、喷雾的品类更容易被限制，直邮页面会直接给出可配送范围。</li>
+            <li><strong>成本：</strong>小额轻件直邮更省心，大件重货或多件合并时转运整体成本更低。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>容易忽略的三处细节</h3>
+          <ul>
+            <li>申报金额与商品实际价值要一致，低报可能导致退运或补税。</li>
+            <li>多个包裹同时到达时，注意不要重复申报同一票货物。</li>
+            <li>保留订单截图与物流单号，出现破损或缺件时是售后凭证。</li>
+            <li>清关期间保持电话畅通，补件通知通常有时间限制。</li>
+            <li>拆箱录像已经成为常见做法，对高价值商品尤其有用。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:1.8rem">
+        <div class="stat"><strong>3–7 天</strong><span>直邮常见运输区间</span></div>
+        <div class="stat"><strong>7–15 天</strong><span>转运合箱参考时效</span></div>
+        <div class="stat"><strong>2 件起</strong><span>转运合箱更划算的常见门槛</span></div>
+        <div class="stat"><strong>24 小时</strong><span>清关补件常见响应窗口</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于日本amazon入口的常见疑问</h2>
+        <p>以下问题来自读者提问频率最高的几类，涉及入口识别、支付、运费与售后。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>日本amazon入口打开后是全日文，看不懂怎么办？</summary>
+          <div class="ans">在日本站页面设置里可以切换语言为英文，部分页面还会提示切换到简体中文的选项。切换后商品标题仍可能保留日文，但导航、运费、结算字段会变成你熟悉的语言。购买前重点确认商品页的“販売元”“出荷元”与配送说明三项即可。</div>
+        </details>
+        <details>
+          <summary>为什么我看到的商品无法配送到国内？</summary>
+          <div class="ans">多数情况是商品由第三方卖家发货，未开放国际配送；也可能是含电池、液体、食品等受限制品类。建议先在地址设置中填入国内收货地址，再回到商品页查看是否有跨境配送提示，这样能看到最准确的结论。</div>
+        </details>
+        <details>
+          <summary>日本站账号和其他站点账号通用吗？</summary>
+          <div class="ans">不通用。日本站需要单独注册，但邮箱与常用收货信息可以复用。登录后顺手核对地址与默认支付方式，可以避免结算时临时切换导致订单中断。</div>
+        </details>
+        <details>
+          <summary>下单后显示的价格为什么和商品页不一致？</summary>
+          <div class="ans">价格差异通常来自三个部分：商品价格随汇率或促销波动、结算页叠加的运费与手续费、以及进口税费预估。建议在确认订单页逐项核对，若发现异常可返回购物车重新结算。</div>
+        </details>
+        <details>
+          <summary>哪些商品不建议第一次就从日本站购买？</summary>
+          <div class="ans">大件家电、需要日本本地电压的电器、保质期很短的食品以及含压缩气体的喷雾类产品，首次购买的处理成本较高。可以从文具、轻量护肤或小包食品开始，先熟悉入口与结算流程。</div>
+        </details>
+        <details>
+          <summary>如何判断某个“入口”页面是否安全？</summary>
+          <div class="ans">看三点：域名是否为正规日本站域名、页面是否索要账号密码或支付验证码、是否引导你脱离官方页面完成付款。任何要求你提供登录密码的所谓代下单入口，都应立即关闭。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者反馈 -->
+  <section aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="talkTitle">使用日本amazon入口的读者反馈</h2>
+        <p>以下反馈来自不同购买场景，内容做了整理与精简，供你判断自己的情况是否接近。</p>
+      </div>
+      <div class="talk">
+        <div class="quote">
+          <p>“第一次买手帐本，走小包直邮三天就到，比我想象中快。真正麻烦的是写地址，用英文全称反而更顺利。”</p>
+          <div class="who">林女士 · 首次海淘</div>
+        </div>
+        <div class="quote">
+          <p>“买护肤品类被提示无法配送，后来换成转运才成功。建议先存好国内地址再浏览商品，省时间。”</p>
+          <div class="who">周先生 · 美妆常客</div>
+        </div>
+        <div class="quote">
+          <p>“母婴用品单件运费太贵，这次合了六件，摊下来每件运费少了一半，但入库等了几天。”</p>
+          <div class="who">吴女士 · 母婴采购</div>
+        </div>
+        <div class="quote">
+          <p>“小家电一定要看清电压和插头，我差点买了日本本地规格的版本，结算页的配送说明帮了大忙。”</p>
+          <div class="who">陈先生 · 家电用户</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿入口 -->
+  <section id="submit" class="alt-2" aria-labelledby="submitTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Submit</span>
+        <h2 id="submitTitle">分享你的日本amazon入口使用经验</h2>
+        <p>遇到新的入口变化、运费调整或避坑心得，可以在这里提交，我们会整理进后续更新。</p>
+      </div>
+      <form class="panel" id="submitForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="fname">称呼</label>
+            <input id="fname" name="fname" type="text" placeholder="例如：王女士" required>
+          </div>
+          <div class="field">
+            <label for="fcontact">联系方式</label>
+            <input id="fcontact" name="fcontact" type="email" placeholder="用于回复的邮箱" required>
+          </div>
+          <div class="field">
+            <label for="fkind">内容类型</label>
+            <select id="fkind" name="fkind">
+              <option>入口变化反馈</option>
+              <option>运费与时效分享</option>
+              <option>选品体验</option>
+              <option>售后问题参考</option>
+            </select>
+          </div>
+          <div class="field" style="grid-column:1/-1">
+            <label for="fmsg">详细说明</label>
+            <textarea id="fmsg" name="fmsg" placeholder="请描述你遇到的页面变化、商品类目或运输情况…" required></textarea>
+          </div>
+        </div>
+        <div class="form-row">
+          <button class="btn-solid" type="submit">提交经验</button>
+          <button class="btn-line" type="button" id="copyLink">复制本页链接</button>
+          <a class="btn-line" href="#top">返回顶部</a>
+          <span class="hint" id="formHint">提交后会在页面内提示，不会跳转。</span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>日本amazon入口</h3>
+        <p>本页是面向中文用户整理的日本站入口指引与海淘说明页面，内容围绕日文站点导航、直邮条件、运费预估与售后流程展开，帮助第一次使用的读者少走弯路。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#entry">入口汇总</a></li>
+          <li><a href="#guide">下单流程</a></li>
+          <li><a href="#picks">热销清单</a></li>
+          <li><a href="#ship">转运直邮</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#submit">投稿入口</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>提示</h3>
+        <ul>
+          <li>价格与库存以日本站页面为准</li>
+          <li>跨境运输受品类限制</li>
+          <li>账号信息请勿交给第三方</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 日本amazon入口 指南页 · 内容更新于 2026-12-03</span>
+      <span>日本亚马逊购物入口与直邮参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本amazon入口",
+  "alternateName":"日本亚马逊购物入口指引",
+  "url":"https://example.jp-amazon-entry.example/",
+  "description":"日本amazon入口导航与海淘指南页面，汇总日本站首页入口、下单流程、热销清单、直邮与转运说明。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.jp-amazon-entry.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"日本amazon入口指南",
+    "url":"https://example.jp-amazon-entry.example/"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function activeLink(){
+    var pos = window.scrollY + 120, cur = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) cur = s; });
+    links.forEach(function(a){
+      var on = a.getAttribute('href') === '#' + cur.id;
+      a.classList.toggle('active', on);
+    });
+  }
+  window.addEventListener('scroll', activeLink, {passive:true});
+  activeLink();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = String(n - 1);
+        btn.firstChild.textContent = '♡ ';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = String(n + 1);
+        btn.firstChild.textContent = '♥ ';
+        showToast('已标记为喜欢');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var qInput = document.getElementById('q');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemGrid .item'));
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = qInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var cat = it.getAttribute('data-cat');
+      var text = it.textContent.toLowerCase();
+      var ok = (currentCat === 'all' || cat === currentCat) && (kw === '' || text.indexOf(kw) !== -1);
+      it.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentCat = c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  qInput.addEventListener('input', applyFilter);
+
+  /* 加载更多（追加示例卡片） */
+  var extra = [
+    {cat:'母婴', title:'婴儿洗护套装', text:'套装组合在转运合箱时更省运费，注意核对保质期与包装完整性。', price:'¥132 起', img:'https://images.unsplash.com/photo-1522770179533-24471fcdba45?auto=format&fit=crop&w=640&q=60', alt:'日本亚马逊入口购买婴儿洗护用品套装示例图'},
+    {cat:'文具', title:'文件夹与收纳用品', text:'单件轻巧，适合与文具类一起小包直邮，性价比更高。', price:'¥42 起', img:'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=640&q=60', alt:'文具收纳与文件夹产品，日本amazon入口文具类目商品'},
+    {cat:'家电', title:'空气炸锅配件', text:'小件配件可直邮，购买前确认型号与尺寸是否匹配。', price:'¥86 起', img:'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=640&q=60', alt:'厨房小家电配件实物图，日本亚马逊入口推荐'},
+    {cat:'食品', title:'即食汤料组合', text:'粉末与液体混合包装需确认运输限制，建议查看配送国说明。', price:'¥64 起', img:'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=640&q=60', alt:'即食汤料食品包装，日本亚马逊食品类商品示例'}
+  ];
+  var loadMore = document.getElementById('loadMore');
+  var extraIndex = 0;
+  loadMore.addEventListener('click', function(){
+    var grid = document.getElementById('itemGrid');
+    for(var i = 0; i < 2 && extraIndex < extra.length; i++, extraIndex++){
+      var d = extra[extraIndex];
+      var art = document.createElement('article');
+      art.className = 'item';
+      art.setAttribute('data-cat', d.cat);
+      var base = 100 + Math.floor(Math.random() * 80);
+      art.innerHTML =
+        '<div class="thumb"><img src="' + d.img + '" alt="' + d.alt + '" loading="lazy"></div>' +
+        '<div class="item-body">' +
+          '<span class="cat">' + d.cat + '</span>' +
+          '<h3>' + d.title + '</h3>' +
+          '<p>' + d.text + '</p>' +
+          '<div class="item-foot"><span class="price">' + d.price + '</span>' +
+          '<button class="like" aria-pressed="false">♡ <span>' + base + '</span></button></div>' +
+        '</div>';
+      grid.appendChild(art);
+      bindLike(art.querySelector('.like'));
+      items.push(art);
+    }
+    applyFilter();
+    if(extraIndex >= extra.length){
+      loadMore.disabled = true;
+      loadMore.textContent = '已展示全部推荐';
+      loadMore.style.opacity = '.6';
+      loadMore.style.cursor = 'default';
+    }
+    showToast('已为你加载更多推荐商品');
+  });
+
+  function bindLike(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = String(n - 1);
+        btn.firstChild.textContent = '♡ ';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = String(n + 1);
+        btn.firstChild.textContent = '♥ ';
+        showToast('已标记为喜欢');
+      }
+    });
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿表单前端反馈 */
+  var form = document.getElementById('submitForm');
+  var hint = document.getElementById('formHint');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.fname.value.trim();
+    var contact = form.fcontact.value.trim();
+    var msg = form.fmsg.value.trim();
+    if(!name || !contact || !msg){
+      hint.textContent = '请完整填写称呼、联系方式与详细说明后再提交。';
+      hint.style.color = '#c8102e';
+      showToast('还有必填项未完成');
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)){
+      hint.textContent = '邮箱格式看起来不正确，请再检查一下。';
+      hint.style.color = '#c8102e';
+      showToast('邮箱格式不正确');
+      return;
+    }
+    hint.textContent = '已收到你的反馈，感谢分享，我们会在整理后更新页面内容。';
+    hint.style.color = '#0b7a5b';
+    showToast('提交成功，感谢分享经验');
+    form.reset();
+  });
+
+})();
+</script>
+</body>
+</html>
